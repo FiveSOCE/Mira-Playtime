@@ -8,8 +8,6 @@
 
 [View all releases](https://github.com/FiveSOCE/Mira-Playtime/releases)
 
-MiraPlaytime tracks active, AFK-aware player playtime for the Mira Paper server suite. It separates genuine activity from raw connection time and maintains daily, weekly and all-time totals and leaderboards.
-
 ## Requirements / Dependencies
 
 - Paper 1.21.11
