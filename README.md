@@ -4,7 +4,7 @@ MiraPlaytime tracks active, AFK-aware player playtime for the Mira Paper server 
 
 ## Download
 
-[**Download MiraPlaytime v0.1.1**](https://github.com/FiveSOCE/Mira-Playtime/releases/download/v0.1.1/MiraPlaytime-0.1.1.jar)
+[**Download MiraPlaytime v0.1.1**](https://github.com/FiveSOCE/Mira-Playtime/releases/download/v0.1.2/MiraPlaytime-0.1.2.jar)
 
 ## Requirements / Dependencies
 
