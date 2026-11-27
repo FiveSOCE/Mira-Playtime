@@ -84,7 +84,7 @@ public final class MiraPlaytimePlugin extends JavaPlugin implements Listener {
                         ? "AFK-aware playtime ready; MiraLeaderboards unavailable"
                         : "AFK-aware playtime, milestones and Leaderboards publishing ready");
 
-        getLogger().info("MiraPlaytime v" + getPluginMeta().getVersion() + " enabled using timezone " + zone + ".");
+        getLogger().info("MiraPlaytime v" + getDescription().getVersion() + " enabled using timezone " + zone + ".");
     }
 
     @Override
@@ -544,7 +544,7 @@ public final class MiraPlaytimePlugin extends JavaPlugin implements Listener {
 
         @Override public @NotNull String getIdentifier() { return "miraplaytime"; }
         @Override public @NotNull String getAuthor() { return "FiveS"; }
-        @Override public @NotNull String getVersion() { return plugin.getPluginMeta().getVersion(); }
+        @Override public @NotNull String getVersion() { return plugin.getDescription().getVersion(); }
         @Override public boolean persist() { return true; }
 
         @Override
