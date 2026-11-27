@@ -1,7 +1,7 @@
 name: MiraPlaytime
 version: ${version}
 main: com.mira.playtime.MiraPlaytimePlugin
-api-version: '1.21'
+api-version: '1.18'
 author: FiveS
 depend: [MiraCore]
 softdepend: [PlaceholderAPI, MiraLeaderboards]
