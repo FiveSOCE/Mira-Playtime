@@ -1,6 +1,6 @@
 # MiraPlaytime
 
-Plugin for the Mira Paper server suite.
+AFK-aware player playtime tracking with persistent totals, milestones, PlaceholderAPI values and optional leaderboard integration.
 
 ## Downloads and compatibility
 
@@ -17,8 +17,7 @@ Plugin for the Mira Paper server suite.
 
 ## Dependencies and installation
 
-- Paper 1.21.11
-- Java 21
+- **Paper and Java:** Use Paper 1.18.2 with Java 17 for the legacy build; modern releases target Paper 1.21.11–26.2 with the runtime required by that server.
 - MiraCore 0.2.0 or newer
 - PlaceholderAPI optional
 - MiraLeaderboards optional
