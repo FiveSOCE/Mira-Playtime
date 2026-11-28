@@ -16,9 +16,9 @@ val miraCoreVersion = "0.6.1-1.18.2"
 val miraCoreSha256 = "91a1aacad3f1249877afdd5381d83998c33251bf08a30711f2a15c580feaee39"
 val miraCoreJar = layout.projectDirectory.file("libs/MiraCore_1.18.2.jar").asFile
 
-val miraLeaderboardsVersion = "0.1.1"
-val miraLeaderboardsSha256 = "5aa21464ae66757fb235b86bf32d080dfb1f9239a8236468005b41be2fa7ec9a"
-val miraLeaderboardsJar = layout.projectDirectory.file("libs/MiraLeaderboards-$miraLeaderboardsVersion.jar").asFile
+val miraLeaderboardsVersion = "0.1.2-1.18.2"
+val miraLeaderboardsSha256 = "8c6eec5f60a52741038c3fdb027c42f5a08a621b8149c558a13befc9fa7592fb"
+val miraLeaderboardsJar = layout.projectDirectory.file("libs/MiraLeaderboards_1.18.2.jar").asFile
 
 fun sha256(file: File): String {
     val digest = MessageDigest.getInstance("SHA-256")
@@ -40,7 +40,7 @@ val downloadMiraDependencies by tasks.registering {
             miraCoreSha256
         )
         downloadVerified(
-            "https://github.com/FiveSOCE/Mira-Leaderboards/releases/download/v$miraLeaderboardsVersion/MiraLeaderboards-$miraLeaderboardsVersion.jar",
+            "https://github.com/FiveSOCE/Mira-Leaderboards/releases/download/dev-1.18.2/MiraLeaderboards_1.18.2.jar",
             miraLeaderboardsJar,
             miraLeaderboardsSha256
         )
