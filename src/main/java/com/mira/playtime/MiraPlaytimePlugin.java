@@ -31,8 +31,8 @@ import java.time.temporal.WeekFields;
 import java.util.*;
 import java.util.concurrent.ConcurrentHashMap;
 
-public final class MiraPlaytimePlugin extends JavaPlugin implements Listener {
-    private static final String PREFIX = "&5&lMira &8>> &r";
+public class MiraPlaytimePlugin extends JavaPlugin implements Listener {
+    private static final String PREFIX = "&5&lValkyria &8>> &r";
 
     private final Map<UUID, Long> lastActivity = new ConcurrentHashMap<>();
     private MiraCore core;
@@ -84,7 +84,7 @@ public final class MiraPlaytimePlugin extends JavaPlugin implements Listener {
                         ? "AFK-aware playtime ready; MiraLeaderboards unavailable"
                         : "AFK-aware playtime, milestones and Leaderboards publishing ready");
 
-        getLogger().info("MiraPlaytime v" + getPluginMeta().getVersion() + " enabled using timezone " + zone + ".");
+        getLogger().info("ValkyriaPlaytime v" + getPluginMeta().getVersion() + " enabled using timezone " + zone + ".");
     }
 
     @Override

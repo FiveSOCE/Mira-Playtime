@@ -1,6 +1,7 @@
-name: MiraPlaytime
+name: ValkyriaPlaytime
+provides: [MiraPlaytime]
 version: ${version}
-main: com.mira.playtime.MiraPlaytimePlugin
+main: com.valkyria.playtime.ValkyriaPlaytimePlugin
 api-version: '1.21'
 author: FiveS
 depend: [MiraCore]
@@ -15,3 +16,8 @@ commands:
 permissions:
   miraplaytime.others:
     default: op
+
+  valkyriaplaytime.others:
+    default: false
+    children:
+      miraplaytime.others: true
